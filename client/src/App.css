@@ -1,0 +1,1175 @@
+.App {
+  text-align: center;
+}
+
+.App-logo {
+  height: 40vmin;
+  pointer-events: none;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .App-logo {
+    animation: App-logo-spin infinite 20s linear;
+  }
+}
+
+.App-header {
+  background-color: #282c34;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-size: calc(10px + 2vmin);
+  color: white;
+}
+
+.App-link {
+  color: #61dafb;
+}
+
+@keyframes App-logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+.events-toolbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.events-search {
+  flex: 1;
+  max-width: 420px;
+  padding: 0.55rem 0.9rem;
+  border-radius: 999px;
+  border: 1px solid #c2b39b;
+  background-color: #f7f1e4;
+  color: #2b1b17;
+  font-size: 0.95rem;
+}
+
+.events-search::placeholder {
+  color: #8c7a63;
+}
+
+.events-search:focus {
+  outline: none;
+  border-color: #990000;
+  box-shadow: 0 0 0 2px rgba(153, 0, 0, 0.2);
+  background-color: #fffdf7;
+}
+
+.create-event-button {
+  border: none;
+  border-radius: 999px;
+  padding: 0.6rem 1.4rem;
+  font-weight: 600;
+  font-size: 0.95rem;
+  cursor: pointer;
+  background-color: #990000;
+  color: white;
+}
+/* ---------- Events page layout ---------- */
+
+.events-page {
+  padding: 2rem 2.5rem;
+}
+
+.events-header-row {
+  margin-bottom: 0.5rem;
+}
+
+.page-title {
+  font-size: 2.1rem;
+  font-weight: 700;
+  color: #1f130f;
+}
+
+/* toolbar (search + button) */
+.events-toolbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.events-search {
+  flex: 1;
+  max-width: 420px;
+  padding: 0.55rem 0.9rem;
+  border-radius: 999px;
+  border: 1px solid #c2b39b;
+  background-color: #f7f1e4;
+  color: #2b1b17;
+  font-size: 0.95rem;
+}
+
+.events-search::placeholder {
+  color: #8c7a63;
+}
+
+.events-search:focus {
+  outline: none;
+  border-color: #990000;
+  box-shadow: 0 0 0 2px rgba(153, 0, 0, 0.25);
+  background-color: #fffdf7;
+}
+
+.create-event-button {
+  border: none;
+  border-radius: 999px;
+  padding: 0.6rem 1.4rem;
+  font-weight: 600;
+  font-size: 0.95rem;
+  cursor: pointer;
+  background-color: #990000;
+  color: #ffffff;
+  transition: background-color 0.15s ease, transform 0.1s ease;
+}
+
+.create-event-button:hover {
+  background-color: #7b0000;
+  transform: translateY(-1px);
+}
+
+/* cards grid */
+.events-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 1.8rem;
+}
+
+/* single event card */
+.event-card {
+  background-color: #191919;
+  color: #fdf6e4;
+  border-radius: 18px;
+  padding: 1.5rem 1.75rem;
+  box-shadow: 0 18px 40px rgba(0, 0, 0, 0.45);
+  border: 1px solid rgba(0, 0, 0, 0.7);
+}
+
+.event-title {
+  font-size: 1.3rem;
+  font-weight: 700;
+  margin: 0 0 0.35rem 0;
+}
+
+.event-pill {
+  display: inline-block;
+  margin-bottom: 0.75rem;
+  padding: 0.2rem 0.65rem;
+  border-radius: 999px;
+  background-color: #333333;
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.event-description {
+  font-size: 0.95rem;
+  line-height: 1.4;
+  margin-bottom: 0.9rem;
+  color: #f6eadd;
+}
+
+.event-meta p {
+  margin: 0.15rem 0;
+  font-size: 0.9rem;
+}
+
+.label {
+  font-weight: 600;
+}
+
+/* card footer buttons */
+
+.event-card-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 0.5rem;
+  margin-top: 1.1rem;
+}
+
+.secondary-button,
+.danger-button {
+  border-radius: 999px;
+  border: none;
+  padding: 0.45rem 0.95rem;
+  font-size: 0.85rem;
+  cursor: pointer;
+  font-weight: 500;
+}
+
+.secondary-button {
+  background-color: #f0e4d2;
+  color: #23110f;
+}
+
+.secondary-button:hover {
+  background-color: #e3d4bf;
+}
+
+.danger-button {
+  background-color: #b00020;
+  color: #ffffff;
+}
+
+.danger-button:hover {
+  background-color: #8c0019;
+}
+
+/* utility text */
+.muted-text {
+  font-size: 0.9rem;
+  color: #7b6651;
+}
+
+.error-text {
+  font-size: 0.9rem;
+  color: #b00020;
+  margin-bottom: 0.75rem;
+}
+
+/* ============================
+   Analytics Dashboard Styles
+   ============================ */
+
+.analytics-page {
+  padding: 2.5rem 3rem;
+  background-color: #f6efe5; /* IU cream */
+  min-height: 100vh;
+  color: #111;
+}
+
+.analytics-page h1 {
+  font-size: 2.3rem;
+  font-weight: 700;
+  margin-bottom: 1.5rem;
+}
+
+.analytics-section {
+  margin-bottom: 2rem;
+}
+
+.analytics-section h2 {
+  font-size: 1.3rem;
+  font-weight: 600;
+  margin-bottom: 0.75rem;
+}
+
+/* Overview cards */
+
+.card-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.25rem;
+}
+
+.stat-card {
+  min-width: 180px;
+  padding: 1rem 1.25rem;
+  border-radius: 0.9rem;
+  background-color: #111111;
+  color: #f6efe5;
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.35);
+}
+
+.stat-card .label {
+  font-size: 0.8rem;
+  opacity: 0.85;
+  margin-bottom: 0.35rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+
+.stat-card .value {
+  font-size: 1.7rem;
+  font-weight: 700;
+}
+
+/* Two-column layout for tables */
+
+.analytics-grid {
+  display: grid;
+  grid-template-columns: 2fr 2fr;
+  gap: 1.75rem;
+}
+
+.analytics-column {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+/* Table cards */
+
+.analytics-table-card {
+  background-color: #111111;
+  border-radius: 0.9rem;
+  padding: 1rem 1.25rem;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.35);
+  overflow-x: auto;
+}
+
+.analytics-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.9rem;
+  color: #f6efe5;
+}
+
+.analytics-table th,
+.analytics-table td {
+  padding: 0.5rem 0.75rem;
+  text-align: left;
+}
+
+.analytics-table th {
+  font-weight: 600;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.analytics-table tbody tr:nth-child(even) {
+  background-color: rgba(255, 255, 255, 0.05);
+}
+
+/* Small screens: stack columns */
+
+@media (max-width: 900px) {
+  .analytics-page {
+    padding: 1.5rem 1.25rem;
+  }
+
+  .analytics-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* ===== Events controls (search + create) ===== */
+.events-controls {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-top: 10px;
+}
+
+.search-input {
+  width: 320px;
+  padding: 10px 12px;
+  border-radius: 10px;
+  border: 1px solid rgba(255,255,255,0.15);
+  background: rgba(0,0,0,0.35);
+  color: #fff;
+  outline: none;
+}
+
+.search-input::placeholder {
+  color: rgba(255,255,255,0.6);
+}
+
+.create-btn {
+  padding: 10px 14px;
+  border-radius: 999px;
+  border: none;
+  cursor: pointer;
+  font-weight: 700;
+  background: #7b0000;      /* IU-ish */
+  color: white;
+}
+
+.create-btn:hover {
+  filter: brightness(1.05);
+}
+
+/* ===== Card action buttons ===== */
+.event-actions {
+  display: flex;
+  gap: 10px;
+  margin-top: 14px;
+}
+
+.edit-btn {
+  padding: 8px 14px;
+  border-radius: 999px;
+  border: none;
+  cursor: pointer;
+  font-weight: 700;
+  background: rgba(255,255,255,0.15);
+  color: white;
+}
+
+.delete-btn {
+  padding: 8px 14px;
+  border-radius: 999px;
+  border: none;
+  cursor: pointer;
+  font-weight: 700;
+  background: #7b0000;
+  color: white;
+}
+
+/* ===== Modal MUST be on top ===== */
+.modal-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.6);
+  z-index: 99999; /* THIS is the big fix */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 18px;
+}
+
+.modal {
+  width: min(700px, 95vw);
+  max-height: 90vh;
+  overflow: auto;
+  background: #101010;
+  color: white;
+  border-radius: 18px;
+  padding: 18px;
+  box-shadow: 0 15px 50px rgba(0,0,0,0.5);
+}
+
+.modal input,
+.modal textarea,
+.modal select {
+  width: 100%;
+  margin-top: 6px;
+  margin-bottom: 12px;
+  padding: 10px 12px;
+  border-radius: 10px;
+  border: 1px solid rgba(255,255,255,0.15);
+  background: rgba(255,255,255,0.06);
+  color: white;
+  outline: none;
+}
+
+.modal-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+  margin-top: 12px;
+}
+
+.btn-secondary {
+  padding: 10px 14px;
+  border-radius: 999px;
+  border: none;
+  cursor: pointer;
+  background: rgba(255,255,255,0.15);
+  color: white;
+  font-weight: 700;
+}
+
+.btn-primary {
+  padding: 10px 14px;
+  border-radius: 999px;
+  border: none;
+  cursor: pointer;
+  background: #7b0000;
+  color: white;
+  font-weight: 700;
+}
+
+/* ---------- HoosierHub Modal (restore clean design) ---------- */
+.hh-modal-overlay{
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.55);
+  backdrop-filter: blur(4px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+  z-index: 9999;
+}
+
+.hh-modal{
+  width: min(820px, 95vw);
+  max-height: 85vh;
+  overflow: hidden;
+  border-radius: 18px;
+  background: rgba(18,18,18,0.96);
+  box-shadow: 0 20px 60px rgba(0,0,0,0.55);
+  border: 1px solid rgba(255,255,255,0.10);
+}
+
+.hh-modal-header{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  padding: 18px 20px;
+  border-bottom: 1px solid rgba(255,255,255,0.08);
+}
+
+.hh-modal-title{
+  margin:0;
+  font-size: 26px;
+  color: #fff;
+  letter-spacing: 0.2px;
+}
+
+.hh-modal-x{
+  border: 0;
+  background: rgba(255,255,255,0.08);
+  color: #fff;
+  width: 36px;
+  height: 36px;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.hh-modal-error{
+  margin: 12px 20px 0;
+  padding: 10px 12px;
+  border-radius: 12px;
+  background: rgba(255,0,0,0.12);
+  border: 1px solid rgba(255,0,0,0.22);
+  color: #ffd2d2;
+  font-size: 14px;
+}
+
+.hh-modal-body{
+  padding: 18px 20px 20px;
+  max-height: calc(85vh - 64px);
+  overflow: auto;
+}
+
+.hh-grid{
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px 14px;
+}
+
+.hh-span2{ grid-column: 1 / -1; }
+
+.hh-field label{
+  display:block;
+  margin-bottom: 6px;
+  color: rgba(255,255,255,0.78);
+  font-size: 13px;
+}
+
+.hh-field input,
+.hh-field textarea,
+.hh-field select{
+  width: 100%;
+  padding: 12px 12px;
+  border-radius: 12px;
+  border: 1px solid rgba(255,255,255,0.12);
+  background: rgba(255,255,255,0.06);
+  color: #fff;
+  outline: none;
+}
+
+.hh-field textarea{ resize: vertical; }
+
+.hh-modal-actions{
+  display:flex;
+  justify-content:flex-end;
+  gap: 10px;
+  margin-top: 16px;
+  padding-top: 14px;
+  border-top: 1px solid rgba(255,255,255,0.08);
+}
+
+.hh-btn{
+  padding: 10px 14px;
+  border-radius: 12px;
+  border: 0;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.hh-btn.primary{
+  background: #8b0000;
+  color: #fff;
+}
+
+.hh-btn.secondary{
+  background: rgba(255,255,255,0.10);
+  color: #fff;
+}
+
+@media (max-width: 680px){
+  .hh-grid{ grid-template-columns: 1fr; }
+  .hh-span2{ grid-column: auto; }
+}
+
+/* ======= OLD LIGHT MODAL DESIGN (restore) ======= */
+.modal-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.35);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 9999;
+  padding: 18px;
+}
+
+.modal-content {
+  position: relative;
+  width: 900px;
+  max-width: 95vw;
+  background: #f5f1ea;
+  border-radius: 14px;
+  box-shadow: 0 20px 60px rgba(0,0,0,0.35);
+  padding: 18px 22px 16px;
+}
+
+.modal-title {
+  margin: 4px 0 14px;
+  color: #8b0000;
+  font-size: 26px;
+  font-weight: 800;
+}
+
+.modal-close {
+  position: absolute;
+  top: 14px;
+  right: 16px;
+  border: none;
+  background: transparent;
+  font-size: 20px;
+  cursor: pointer;
+  color: #333;
+}
+
+.modal-error {
+  background: #ffe5e5;
+  border: 1px solid #ffb3b3;
+  color: #7a0000;
+  padding: 10px 12px;
+  border-radius: 10px;
+  margin-bottom: 10px;
+  font-size: 14px;
+}
+
+.modal-form {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  column-gap: 26px;
+  row-gap: 14px;
+  align-items: start;
+}
+
+.form-row {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.form-row-right { justify-self: end; width: 100%; }
+.form-row-wide { grid-column: 1 / -1; }
+
+.form-row label {
+  font-size: 14px;
+  color: #4b4b4b;
+}
+
+.form-row input,
+.form-row textarea,
+.form-row select {
+  width: 100%;
+  height: 30px;
+  padding: 4px 8px;
+  border: 1px solid #cfcfcf;
+  border-radius: 6px;
+  background: #fff;
+  font-size: 14px;
+}
+
+.form-row textarea {
+  height: 64px;
+  resize: none;
+}
+
+.modal-actions {
+  grid-column: 1 / -1;
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+  margin-top: 8px;
+}
+
+.btn-cancel {
+  background: #efefef;
+  border: 1px solid #cfcfcf;
+  color: #333;
+  padding: 8px 14px;
+  border-radius: 18px;
+  cursor: pointer;
+}
+
+.btn-submit {
+  background: #8b0000;
+  border: none;
+  color: white;
+  padding: 8px 16px;
+  border-radius: 18px;
+  cursor: pointer;
+  font-weight: 700;
+}
+
+@media (max-width: 760px) {
+  .modal-form { grid-template-columns: 1fr; }
+  .form-row-right { justify-self: stretch; }
+}
+/* client/src/EventFormModal.css */
+
+.hh-modalOverlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.35);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+  z-index: 9999;
+}
+
+.hh-modal {
+  width: min(980px, 96vw);
+  max-height: 88vh;
+  overflow: auto;
+  background: #f3efe6; /* light warm */
+  border-radius: 18px;
+  box-shadow: 0 18px 45px rgba(0, 0, 0, 0.35);
+  padding: 26px 26px 22px;
+  position: relative;
+}
+
+.hh-close {
+  position: absolute;
+  top: 14px;
+  right: 16px;
+  width: 40px;
+  height: 40px;
+  border: none;
+  background: transparent;
+  font-size: 34px;
+  line-height: 34px;
+  cursor: pointer;
+  color: #222;
+}
+
+.hh-title {
+  margin: 0 0 14px;
+  font-size: 38px;
+  font-weight: 800;
+  color: #8b0000; /* IU-ish */
+}
+
+.hh-error {
+  background: #ffd9d9;
+  border: 1px solid #ff9e9e;
+  color: #7a0000;
+  padding: 14px 16px;
+  border-radius: 12px;
+  margin: 10px 0 18px;
+  font-weight: 600;
+}
+
+.hh-form {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.hh-grid2 {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 18px;
+}
+
+@media (max-width: 860px) {
+  .hh-grid2 {
+    grid-template-columns: 1fr;
+  }
+}
+
+.hh-field label {
+  display: block;
+  font-size: 16px;
+  margin: 0 0 8px;
+  color: #333;
+  font-weight: 600;
+}
+
+.hh-field input,
+.hh-field select,
+.hh-field textarea {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 14px 14px;
+  border-radius: 10px;
+  border: 1px solid #cfcfcf;
+  background: #ffffff;
+  outline: none;
+  font-size: 16px;
+}
+
+.hh-field textarea {
+  min-height: 64px;
+  resize: vertical;
+}
+
+.hh-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 12px;
+  margin-top: 8px;
+}
+
+.hh-btn {
+  padding: 12px 18px;
+  border-radius: 999px;
+  font-weight: 700;
+  cursor: pointer;
+  border: none;
+}
+
+.hh-btn:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+}
+
+.hh-btnGhost {
+  background: #efefef;
+  border: 1px solid #cfcfcf;
+  color: #333;
+}
+
+.hh-btnPrimary {
+  background: #8b0000;
+  color: white;
+}
+/* ===== FIX SELECT DROPDOWN VISIBILITY ===== */
+
+/* Select field (closed state) */
+.modal select {
+  background-color: #ffffff;
+  color: #111111;
+}
+
+/* Dropdown options */
+.modal select option {
+  background-color: #ffffff;
+  color: #111111;
+}
+
+/* Focus state */
+.modal select:focus {
+  outline: none;
+  border-color: #b00020;
+  box-shadow: 0 0 0 2px rgba(176, 0, 32, 0.15);
+}
+
+/* Disabled placeholder option (if any) */
+.modal select option:disabled {
+  color: #999999;
+}
+/* =========================
+   Event Modal - Fix input text visibility
+   ========================= */
+
+.hh-modal input,
+.hh-modal textarea,
+.hh-modal select {
+  background: #ffffff !important;
+  color: #111111 !important;
+  -webkit-text-fill-color: #111111 !important; /* fixes Chrome autofill / weird overrides */
+  caret-color: #111111 !important;
+  border: 1px solid #cfcfcf !important;
+}
+
+.hh-modal input::placeholder,
+.hh-modal textarea::placeholder {
+  color: #6b7280 !important;
+  opacity: 1 !important;
+}
+
+/* Dropdown menu options (the list) */
+.hh-modal select option {
+  background: #ffffff !important;
+  color: #111111 !important;
+}
+
+/* If Chrome autofill makes text unreadable */
+.hh-modal input:-webkit-autofill,
+.hh-modal textarea:-webkit-autofill,
+.hh-modal select:-webkit-autofill {
+  -webkit-text-fill-color: #111111 !important;
+  box-shadow: 0 0 0px 1000px #ffffff inset !important;
+  transition: background-color 9999s ease-in-out 0s;
+}
+/* =========================
+   Event Modal - Fix input text visibility
+   ========================= */
+
+.hh-modal input,
+.hh-modal textarea,
+.hh-modal select {
+  background: #ffffff !important;
+  color: #111111 !important;
+  -webkit-text-fill-color: #111111 !important; /* fixes Chrome autofill / weird overrides */
+  caret-color: #111111 !important;
+  border: 1px solid #cfcfcf !important;
+}
+
+.hh-modal input::placeholder,
+.hh-modal textarea::placeholder {
+  color: #6b7280 !important;
+  opacity: 1 !important;
+}
+
+/* Dropdown menu options (the list) */
+.hh-modal select option {
+  background: #ffffff !important;
+  color: #111111 !important;
+}
+
+/* If Chrome autofill makes text unreadable */
+.hh-modal input:-webkit-autofill,
+.hh-modal textarea:-webkit-autofill,
+.hh-modal select:-webkit-autofill {
+  -webkit-text-fill-color: #111111 !important;
+  box-shadow: 0 0 0px 1000px #ffffff inset !important;
+  transition: background-color 9999s ease-in-out 0s;
+}
+/* ---- Modal inputs/select visibility fix (text + options) ---- */
+.hh-modal input,
+.hh-modal textarea,
+.hh-modal select {
+  background: #ffffff !important;
+  color: #111111 !important;
+  border: 1px solid rgba(0, 0, 0, 0.25) !important;
+}
+
+.hh-modal input::placeholder,
+.hh-modal textarea::placeholder {
+  color: rgba(0, 0, 0, 0.45) !important;
+}
+
+/* options dropdown itself */
+.hh-modal select option {
+  background: #ffffff !important;
+  color: #111111 !important;
+}
+/* ---- Modal inputs/select visibility fix (text + options) ---- */
+.hh-modal input,
+.hh-modal textarea,
+.hh-modal select {
+  background: #ffffff !important;
+  color: #111111 !important;
+  border: 1px solid rgba(0, 0, 0, 0.25) !important;
+}
+
+.hh-modal input::placeholder,
+.hh-modal textarea::placeholder {
+  color: rgba(0, 0, 0, 0.45) !important;
+}
+
+/* options dropdown itself */
+.hh-modal select option {
+  background: #ffffff !important;
+  color: #111111 !important;
+}
+/* ============================
+   FORCE MODAL VISIBILITY FIX
+   ============================ */
+
+/* Modal overlay */
+.hh-modalOverlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.45);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  /* THIS IS THE CRITICAL PART */
+  z-index: 9999;
+  pointer-events: auto;
+}
+
+/* Modal box */
+.hh-modal {
+  background: #f7f3e8; /* IU cream */
+  border-radius: 20px;
+  width: 900px;
+  max-width: calc(100vw - 64px);
+  max-height: calc(100vh - 64px);
+  overflow-y: auto;
+  padding: 32px;
+  position: relative;
+
+  z-index: 10000;
+  pointer-events: auto;
+}
+
+/* Close button */
+.hh-close {
+  position: absolute;
+  top: 16px;
+  right: 20px;
+  font-size: 28px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  color: #222;
+}
+
+/* Ensure page content never covers modal */
+body, #root {
+  position: relative;
+  z-index: 0;
+}
+/* ===== HoosierHub Modal (original clean light style) ===== */
+
+.hh-modalOverlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.55);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 28px;
+  z-index: 9999;
+}
+
+.hh-modal {
+  width: min(1100px, 96vw);
+  max-height: 88vh;
+  overflow: auto;
+  background: #f7f3e8; /* IU cream */
+  border-radius: 18px;
+  box-shadow: 0 18px 60px rgba(0, 0, 0, 0.35);
+  padding: 28px 28px 22px;
+  position: relative;
+}
+
+.hh-close {
+  position: absolute;
+  right: 18px;
+  top: 14px;
+  border: none;
+  background: transparent;
+  font-size: 34px;
+  line-height: 1;
+  cursor: pointer;
+  color: #111;
+}
+
+.hh-title {
+  margin: 0 0 18px 0;
+  font-size: 54px;
+  font-weight: 900;
+  color: #8c0000;
+  letter-spacing: 0.2px;
+}
+
+.hh-error {
+  background: #ffe2e2;
+  border: 1px solid #ffb1b1;
+  color: #8c0000;
+  padding: 14px 16px;
+  border-radius: 12px;
+  margin-bottom: 16px;
+  font-weight: 700;
+}
+
+.hh-form {
+  display: grid;
+  gap: 18px;
+}
+
+.hh-grid2 {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 22px;
+}
+
+@media (max-width: 900px) {
+  .hh-grid2 {
+    grid-template-columns: 1fr;
+  }
+}
+
+.hh-field label {
+  display: block;
+  font-weight: 800;
+  margin: 0 0 10px 0;
+  color: #111;
+  font-size: 22px;
+}
+
+.hh-field input,
+.hh-field textarea,
+.hh-field select {
+  width: 100%;
+  border-radius: 12px;
+  border: 2px solid rgba(0, 0, 0, 0.18);
+  padding: 14px 16px;
+  font-size: 20px;
+  background: #ffffff;
+  color: #111;              /* FIX: text visible */
+  outline: none;
+}
+
+.hh-field textarea {
+  min-height: 92px;
+  resize: vertical;
+}
+
+.hh-field select option {
+  color: #111;              /* FIX: dropdown options visible */
+  background: #fff;
+}
+
+.hh-actions {
+  display: flex;
+  gap: 14px;
+  justify-content: flex-end;
+  align-items: center;
+  margin-top: 6px;
+}
+
+.hh-btn {
+  border-radius: 999px;
+  padding: 12px 20px;
+  font-size: 18px;
+  font-weight: 900;
+  cursor: pointer;
+}
+
+.hh-btnGhost {
+  border: 2px solid rgba(0, 0, 0, 0.2);
+  background: rgba(255, 255, 255, 0.75);
+  color: #111;
+}
+
+.hh-btnPrimary {
+  border: none;
+  background: #8c0000;
+  color: #fff;
+}
+
+.hh-btn:disabled {
+  opacity: 0.65;
+  cursor: not-allowed;
+}
+
+
+
